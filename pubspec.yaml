@@ -1,0 +1,19 @@
+name: flutter_article_api
+description: Flutter Article Api
+publish_to: 'none'
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.2
+  xml: ^6.6.1
+
+flutter:
+  uses-material-design: true
+
+
+dev_dependencies:
+  flutter_lints: ^4.0.0
